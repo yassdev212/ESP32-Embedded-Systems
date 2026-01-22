@@ -1,0 +1,11 @@
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# Arduino/Editor Junk
+*.hex
+*.bin
+*.elf
+.vscode/
+build/
+libraries/
